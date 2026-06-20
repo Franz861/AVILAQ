@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario Premium</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <form id="formulario">
+        <h2>Registro Empresarial</h2>
+        <p>Complete sus datos para contactarnos</p>
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="nombre" placeholder="Nombre Completo">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" id="correo" placeholder="Correo Electrónico">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" id="telefono" placeholder="Teléfono">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-building"></i>
+            <input type="text" id="empresa" placeholder="Empresa">
+        </div>
+
+        <textarea id="mensaje" placeholder="Escriba su mensaje"></textarea>
+
+        <button type="submit">Enviar Solicitud</button>
+
+        <p id="respuesta"></p>
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
